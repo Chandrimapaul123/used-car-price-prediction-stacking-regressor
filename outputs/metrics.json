@@ -1,0 +1,67 @@
+{
+  "dataset_shape": [
+    3000,
+    12
+  ],
+  "meta_learner_alpha": 162.3777,
+  "meta_weights": [
+    {
+      "base_learner": "Ridge",
+      "meta_weight": -0.0127
+    },
+    {
+      "base_learner": "RandomForest",
+      "meta_weight": -0.1246
+    },
+    {
+      "base_learner": "GradientBoosting",
+      "meta_weight": 0.4411
+    },
+    {
+      "base_learner": "XGBoost",
+      "meta_weight": 0.7166
+    }
+  ],
+  "models": [
+    {
+      "model": "XGBoost",
+      "rmse": 1.1483,
+      "mae": 0.5606,
+      "mape_pct": 8.39,
+      "r2": 0.97773,
+      "cv_5fold_r2": 0.97585
+    },
+    {
+      "model": "GradientBoosting",
+      "rmse": 1.1629,
+      "mae": 0.5744,
+      "mape_pct": 8.75,
+      "r2": 0.97716,
+      "cv_5fold_r2": 0.97381
+    },
+    {
+      "model": "StackingRegressor",
+      "rmse": 1.177,
+      "mae": 0.5723,
+      "mape_pct": 9.43,
+      "r2": 0.9766,
+      "cv_5fold_r2": 0.97629
+    },
+    {
+      "model": "RandomForest",
+      "rmse": 1.6148,
+      "mae": 0.8386,
+      "mape_pct": 12.68,
+      "r2": 0.95596,
+      "cv_5fold_r2": 0.95825
+    },
+    {
+      "model": "Ridge",
+      "rmse": 3.9178,
+      "mae": 2.4246,
+      "mape_pct": 60.81,
+      "r2": 0.74075,
+      "cv_5fold_r2": 0.75447
+    }
+  ]
+}
